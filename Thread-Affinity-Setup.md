@@ -1,0 +1,1 @@
+Thread affinity does require some setup on the OS for performance benefits. Improper setup results in worse performance. See https://github.com/OpenHFT/Java-Thread-Affinity
