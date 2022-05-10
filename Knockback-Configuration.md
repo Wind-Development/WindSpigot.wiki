@@ -20,9 +20,9 @@ Here are what the values of knockback do.
 
 **stop-sprint:** If hits should stop sprinting, if enabled then players need to sprint reset to deal more knockback
 
-**<projectile>-horizontal:** The replacement for "knockback-horizontal" for this projectile
+**|projectile|-horizontal:** The replacement for "knockback-horizontal" for this projectile (you can use this to increase rod knockback)
 
-**<projectile>-vertical:** The replacement for "knockback-vertical" for this projectile
+**|projectile|-vertical:** The replacement for "knockback-vertical" for this projectile
 
 **wtap-extra-horizontal:** The replacement for "extra-horizontal" when a player is on their first hit or after a sprint reset
 
