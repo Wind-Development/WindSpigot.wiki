@@ -10,9 +10,9 @@ Here are what the values of knockback do.
 
 **vertical-max:** The maximum vertical knockback allowed
 
-**extra-horizontal:** The multiplier of horizontal knockback when a player entity attacks a player entity
+**extra-horizontal:** The multiplier of horizontal knockback when a player entity attacks (while sprinting)
 
-**extra-vertical:** The multiplier of vertical knockback when a player entity attacks a player entity
+**extra-vertical:** The multiplier of vertical knockback when a player entity attacks (while sprinting)
 
 **friction-horizontal:** The value horizontal knockback is divided by before calculations (increasing this decreases knockback)
 
