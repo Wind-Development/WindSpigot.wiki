@@ -1,4 +1,6 @@
-Knockback configuration can be done in the file, or with the /kb command. You can copy and paste one of the presets in the file and start editing from there, just make sure to switch the current knockback profile to your new one. You can also create a profile with the "/kb" chat gui. You need op to do this currently, but a permission will be added soon.
+Knockback configuration can be done in the file, or with the /kb command. You can copy and paste one of the presets in the file and start editing from there, just make sure to switch the current knockback profile to your new one. You can also create a profile with the "/kb" chat gui. 
+
+To edit knockback, you need the permission "windspigot.command.knockback"
 
 Here are what the values of knockback do.
 
